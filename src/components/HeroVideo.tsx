@@ -51,7 +51,7 @@ export function HeroVideo({
             </div>
           </div>
           {children && (
-            <div className="animate-hero-delay mx-auto max-w-[420px] bg-[#faf7f2] px-5 pb-5 pt-5 sm:px-0 sm:pb-0 sm:pt-5">
+            <div className="animate-hero-delay mx-auto w-full bg-[#faf7f2] px-2.5 pb-5 pt-3 sm:max-w-[420px] sm:px-0 sm:pb-0 sm:pt-5">
               {children}
             </div>
           )}

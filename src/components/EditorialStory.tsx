@@ -22,9 +22,12 @@ export function EditorialStory({ story, headingId, instagram }: EditorialStoryPr
             aria-label={story.instagramCtaLabel}
             target="_blank"
             rel="noopener noreferrer"
-            className="editorial-link mt-9 inline-flex min-h-12 items-center justify-center px-6 sm:mt-11"
+            className="benefits-cta mt-9 flex min-h-[64px] w-full items-center justify-between px-5 sm:mt-11 sm:min-h-[68px] sm:px-7"
           >
-            {story.instagramCtaLabel}
+            <span>{story.instagramCtaLabel}</span>
+            <span aria-hidden="true" className="benefits-cta-arrow ml-4 flex size-8 shrink-0 items-center justify-center rounded-full border border-white/35">
+              →
+            </span>
           </a>
         )}
       </div>

@@ -125,7 +125,7 @@ export const siteConfig = {
       story: {
         eyebrow: "AWARDS",
         title: "努力は、必ず称えられる。",
-        body: "年2回の表彰式。\n\nBBQ。\n\nグループ運動会。\n\n仲間と笑い、\n\n本気で競い、\n\n本気で喜ぶ。\n\nそれもDEAR'Sの文化です。",
+        body: "努力を称え、仲間と喜びを分かち合う。RIO GROUPでは、年2回の表彰式をはじめ、BBQやグループ運動会など、店舗の枠を越えて仲間と交流できる機会を大切にしています。競い合うだけではなく、共に成長し、成果を全員で祝えることも、RIO GROUPならではの魅力です。",
       },
     },
     {
@@ -138,7 +138,7 @@ export const siteConfig = {
         eyebrow: "SPECIAL BENEFITS",
         title: "今だけ。",
         body: "リニューアルオープンを記念し、\n\n期間限定で\n\n特別日給をご用意しています。\n\nこの条件でスタートできるのは、\n\n今だけです。",
-        instagramCtaLabel: "最高日給133,330円へ挑戦する",
+        instagramCtaLabel: "特別日給13,333円へ挑戦する",
       },
     },
     {
