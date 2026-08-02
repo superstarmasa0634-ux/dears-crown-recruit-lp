@@ -18,7 +18,12 @@ export type ImageContent = {
   alt: string;
   width: number;
   height: number;
-  htmlHeading?: "CONCEPT" | "LEADERS" | "NATIONAL NETWORK" | "AWARDS";
+  story?: {
+    eyebrow: string;
+    title: string;
+    body: string;
+    instagramCtaLabel?: string;
+  };
   applicationCta?: {
     heading: string;
     body: string;
@@ -69,6 +74,11 @@ export const siteConfig = {
       alt: "DEAR'S CROWN リニューアルメッセージ",
       width: 864,
       height: 1820,
+      story: {
+        eyebrow: "RENEWAL OPEN",
+        title: "洗練された空間で、新しい自分が始まる。",
+        body: "高級感のある空間は、お客様のためだけではありません。\n\n毎日働くキャスト自身が誇りを持てる場所。\n\n夢を持った仲間が集まり、\n毎日が刺激になる環境です。",
+      },
     },
     {
       id: "concept",
@@ -76,7 +86,11 @@ export const siteConfig = {
       alt: "DEAR'S CROWNのコンセプト",
       width: 1448,
       height: 1086,
-      htmlHeading: "CONCEPT",
+      story: {
+        eyebrow: "CONCEPT",
+        title: "理想で終わらせない。",
+        body: "変わりたい。\n\n稼ぎたい。\n\n人生を変えたい。\n\nそう思った瞬間から挑戦は始まっています。\n\nその決意を結果へ変えるために、\n\n私たちは本気で向き合います。",
+      },
     },
     {
       id: "leaders",
@@ -84,7 +98,11 @@ export const siteConfig = {
       alt: "DEAR'S CROWNで活躍するリーダーたち",
       width: 1448,
       height: 1086,
-      htmlHeading: "LEADERS",
+      story: {
+        eyebrow: "LEADERS",
+        title: "未経験からでも、ここまで来られる。",
+        body: "現在活躍している役職者の多くも、\n最初は未経験からのスタートでした。\n\n経験よりも、\n\n努力を正しく積み重ねられる環境。\n\nだからこそ、\n\n最短で成長できる教育体制があります。",
+      },
     },
     {
       id: "network",
@@ -92,7 +110,11 @@ export const siteConfig = {
       alt: "DEAR'S CROWNの全国ネットワーク",
       width: 1448,
       height: 1086,
-      htmlHeading: "NATIONAL NETWORK",
+      story: {
+        eyebrow: "RIO GROUP",
+        title: "挑戦の舞台は、日本全国へ。",
+        body: "DEAR'S CROWNは、\n\nRIO GROUPの一員です。\n\n全国へ広がるブランドだからこそ、\n\n店舗の枠を超えた挑戦があります。\n\n一つの店舗で終わらない。\n\nあなたの可能性を広げるステージがあります。",
+      },
     },
     {
       id: "awards",
@@ -100,7 +122,11 @@ export const siteConfig = {
       alt: "DEAR'S CROWNの表彰制度",
       width: 1448,
       height: 1086,
-      htmlHeading: "AWARDS",
+      story: {
+        eyebrow: "AWARDS",
+        title: "努力は、必ず称えられる。",
+        body: "年2回の表彰式。\n\nBBQ。\n\nグループ運動会。\n\n仲間と笑い、\n\n本気で競い、\n\n本気で喜ぶ。\n\nそれもDEAR'Sの文化です。",
+      },
     },
     {
       id: "benefits",
@@ -108,6 +134,12 @@ export const siteConfig = {
       alt: "DEAR'S CROWNの福利厚生",
       width: 1448,
       height: 1086,
+      story: {
+        eyebrow: "SPECIAL BENEFITS",
+        title: "今だけ。",
+        body: "リニューアルオープンを記念し、\n\n期間限定で\n\n特別日給をご用意しています。\n\nこの条件でスタートできるのは、\n\n今だけです。",
+        instagramCtaLabel: "最高日給133,330円へ挑戦する",
+      },
     },
     {
       id: "support",
@@ -137,6 +169,11 @@ export const siteConfig = {
       alt: "DEAR'S CROWNのフィロソフィー",
       width: 1448,
       height: 1086,
+      story: {
+        eyebrow: "GROUP POLICY",
+        title: "自分が育てば、人が育つ。",
+        body: "挑戦する姿が、次の誰かの勇気になる。",
+      },
     },
   ] satisfies ImageContent[],
   recruitInformation: {
@@ -188,6 +225,19 @@ export const siteConfig = {
       variant: "secondary",
     },
   ] satisfies CtaItem[],
+  hostCall: {
+    eyebrow: "BEYOND THE STAGE",
+    title: "HOST CALL",
+    subtitle: "累計1億回再生突破",
+    body: "DEAR'S ACE所属キャストも出演。\n\n日本中から注目される舞台で、\n\n本気で挑戦しています。\n\n夢は、\n\n画面の向こうではなく、\n\nあなた自身が主役になること。",
+    linkLabel: "HOST CALL Official",
+    href: "https://youtube.com/@lastcall_official?si=d0uwA0oBGwZJnIPu",
+  },
+  entry: {
+    eyebrow: "ENTRY",
+    title: "王冠を手にする、その一歩を。",
+    body: "相談からでも構いません。\nあなたの挑戦を、ここから始めてください。",
+  },
   footer: {
     copyright: "© DEAR'S CROWN",
   },

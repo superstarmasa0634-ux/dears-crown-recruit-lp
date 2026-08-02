@@ -3,10 +3,12 @@ import { siteConfig } from "@/data/site";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://dears-crown-recruit-lp.vercel.app"),
   title: siteConfig.seo.title,
   description: siteConfig.seo.description,
   applicationName: siteConfig.seo.siteName,
   openGraph: {
+    url: "https://dears-crown-recruit-lp.vercel.app",
     type: "website",
     locale: "ja_JP",
     siteName: siteConfig.seo.siteName,

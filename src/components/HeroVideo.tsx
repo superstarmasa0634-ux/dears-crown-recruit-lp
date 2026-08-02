@@ -21,14 +21,15 @@ export function HeroVideo({
   return (
     <section id="top" aria-label={ariaLabel} className="overflow-hidden bg-[linear-gradient(135deg,#eee6dc_0%,#faf7f2_42%,#f4eee6_100%)] pt-[60px]">
       <div className="mx-auto grid min-h-[calc(100svh-60px)] w-full max-w-[960px] grid-cols-1 items-center sm:grid-cols-[minmax(0,1fr)_auto] sm:gap-8 sm:px-8">
-        <div className="order-2 px-6 pb-14 pt-24 text-left text-[#27211c] sm:order-1 sm:px-0 sm:py-16">
-          <h1 className="animate-hero whitespace-pre-line text-[1.55rem] font-light leading-[1.75] tracking-[0.1em] sm:text-[27px] sm:tracking-[0.08em]">
+        <div className="order-2 px-6 pb-16 pt-14 text-left text-[#27211c] sm:order-1 sm:px-0 sm:py-16">
+          <p className="mb-5 text-[9px] tracking-[0.34em] text-[#a08457]">DEAR&apos;S CROWN RECRUIT</p>
+          <h1 className="animate-hero font-editorial whitespace-pre-line text-[1.65rem] font-normal leading-[1.7] tracking-[0.08em] sm:text-[31px] sm:tracking-[0.07em]">
             {catchphrase}
           </h1>
         </div>
 
-        <div className="order-1 mx-auto w-full bg-black sm:order-2 sm:w-auto sm:bg-transparent sm:pb-20">
-          <div className="relative mx-auto aspect-[9/16] w-full bg-black sm:h-[min(104svh,960px)] sm:w-auto">
+        <div className="order-1 mx-auto w-full bg-black sm:order-2 sm:w-auto sm:bg-transparent sm:pb-12 sm:pt-5">
+          <div className="relative mx-auto aspect-[9/16] w-full bg-black sm:h-[min(94svh,900px)] sm:w-auto">
             <div className="absolute inset-0 overflow-hidden bg-black">
             <video
               className="absolute inset-0 h-full w-full object-contain"
@@ -48,12 +49,12 @@ export function HeroVideo({
               SCROLL
             </p>
             </div>
-            {children && (
-              <div className="absolute inset-x-5 bottom-0 z-20 mx-auto max-w-[380px] translate-y-[62%]">
-                <div className="animate-hero-delay">{children}</div>
-              </div>
-            )}
           </div>
+          {children && (
+            <div className="animate-hero-delay mx-auto max-w-[420px] bg-[#faf7f2] px-5 pb-5 pt-5 sm:px-0 sm:pb-0 sm:pt-5">
+              {children}
+            </div>
+          )}
         </div>
       </div>
     </section>

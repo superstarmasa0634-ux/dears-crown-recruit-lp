@@ -5,7 +5,7 @@ import { useState } from "react";
 import type { ImageContent } from "@/data/site";
 import { Reveal } from "./Reveal";
 
-type ImageSectionProps = Omit<ImageContent, "id" | "htmlHeading"> & {
+type ImageSectionProps = Omit<ImageContent, "id" | "story" | "applicationCta" | "priority"> & {
   className?: string;
 };
 
