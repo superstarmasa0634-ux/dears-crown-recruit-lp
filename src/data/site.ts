@@ -166,14 +166,9 @@ export const siteConfig = {
     {
       id: "philosophy",
       src: "/images/crown-lp/10-philosophy.webp",
-      alt: "DEAR'S CROWNのフィロソフィー",
+      alt: "UNITED Dear's本店代表・天音恋愛とRIO GROUPの理念",
       width: 1448,
       height: 1086,
-      story: {
-        eyebrow: "GROUP POLICY",
-        title: "自分が育てば、人が育つ。",
-        body: "挑戦する姿が、次の誰かの勇気になる。",
-      },
     },
   ] satisfies ImageContent[],
   recruitInformation: {
@@ -226,11 +221,11 @@ export const siteConfig = {
     },
   ] satisfies CtaItem[],
   hostCall: {
-    eyebrow: "BEYOND THE STAGE",
     title: "HOST CALL",
-    subtitle: "累計1億回再生突破",
-    body: "DEAR'S ACE所属キャストも出演。\n\n日本中から注目される舞台で、\n\n本気で挑戦しています。\n\n夢は、\n\n画面の向こうではなく、\n\nあなた自身が主役になること。",
+    subtitle: "累計1億回再生突破。",
+    body: "UNITED Dear's本店代表・天音恋愛が出演する、\n\n業界最大級のYouTubeチャンネル\n\n「HOST CALL」\n\n画面の向こうで活躍する人たちも、\n\n最初は一歩を踏み出すところから始まりました。\n\n次に挑戦するのは、\n\nあなたかもしれません。",
     linkLabel: "HOST CALL Official",
+    linkCaption: "YouTubeで視聴する",
     href: "https://youtube.com/@lastcall_official?si=d0uwA0oBGwZJnIPu",
   },
   entry: {
