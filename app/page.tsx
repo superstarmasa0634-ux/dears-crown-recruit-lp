@@ -1,4 +1,5 @@
 import { Fragment } from "react";
+import { AgeGate } from "@/components/AgeGate";
 import { CTA } from "@/components/CTA";
 import { ApplicationCTA } from "@/components/ApplicationCTA";
 import { EditorialStory } from "@/components/EditorialStory";
@@ -18,6 +19,7 @@ export default function HomePage() {
 
   return (
     <>
+      <AgeGate brandName={siteConfig.brand.name} />
       <Header
         brandName={siteConfig.brand.name}
         homeLabel={siteConfig.brand.homeLabel}

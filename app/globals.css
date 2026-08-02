@@ -15,6 +15,14 @@
 
 html { scroll-behavior: smooth; }
 body { margin: 0; background: var(--background); color: var(--foreground); font-family: var(--font-body); letter-spacing: .015em; }
+html.age-gate-active,
+html.age-gate-active body { overflow: hidden; overscroll-behavior: none; }
+html.age-gate-active body { position: fixed; inset: 0; width: 100%; touch-action: none; }
+.age-gate { opacity: 1; transition: opacity 400ms ease; }
+.age-gate.is-leaving { opacity: 0; pointer-events: none; }
+.age-gate-enter { box-shadow: inset 0 0 0 1px rgba(255,255,255,.035), 0 5px 20px rgba(0,0,0,.28); transition: background-color 250ms ease, box-shadow 250ms ease, transform 250ms ease, border-color 250ms ease; }
+.age-gate-enter:hover { transform: translateY(-1px); border-color: #d4b77f; background: rgba(28,24,20,.9); box-shadow: inset 0 0 18px rgba(185,155,104,.08), 0 0 20px rgba(185,155,104,.2), 0 8px 24px rgba(0,0,0,.34); }
+.age-gate-enter:focus-visible { outline: 1px solid #f0d6a3; outline-offset: 4px; }
 .font-editorial { font-family: var(--font-editorial); }
 .editorial-copy { text-align: left; }
 .editorial-eyebrow { color: #a08457; font-family: var(--font-editorial); font-size: 10px; letter-spacing: .32em; }
@@ -41,4 +49,5 @@ body { margin: 0; background: var(--background); color: var(--foreground); font-
   .reveal, .reveal.is-visible, .animate-hero, .animate-hero-delay {
     opacity: 1; transform: none; animation: none; transition: none;
   }
+  .age-gate, .age-gate-enter { transition-duration: 1ms; }
 }
